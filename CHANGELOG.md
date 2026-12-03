@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Section "Purpose and boundaries" that clarifies the scope of the extension
+  ([#21](https://github.com/stac-extensions/order/issues/21))
+
 ### Changed
 
 - Added enum to `order:status` as defined in the README before.

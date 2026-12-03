@@ -18,6 +18,18 @@ delivered, served, or otherwise made available (e.g., after a purchase).
 - [JSON Schema](json-schema/schema.json)
 - [Changelog](./CHANGELOG.md)
 
+## Purpose and boundaries
+
+This extension gives the ordering state of an Item or Asset, as a client observes it.
+It carries the consequence of the provider rules, for example the current `order:status` or the `expires` instant.
+It does not carry the rules themselves, and it does not describe why the provider put the Item or Asset in that state.
+
+The reasons for a state are specific to each provider. Examples are retry policies, user quotas,
+queue positions, processing capacity and storage lifecycle rules.
+These belong in the document linked with `rel="order"` or in an ordering API.
+A field belongs in this extension only when it changes what a client does with the Item or Asset,
+with no knowledge of the provider that manages the order.
+
 ## Ordering Scenarios
 
 This extension can be used to enable several ordering scenarios. Some examples are described in the following sections
